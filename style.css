@@ -1,0 +1,58 @@
+/* Questão 1 */
+body { background-color: #f2f2f2; }
+
+/* Questão 2 */
+h1 {
+  text-align: center;
+  color: darkblue;
+  font-family: Arial, sans-serif;
+}
+
+/* Questão 3 */
+p {
+  text-align: justify;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+/* Questão 4 */
+.card {
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+  padding: 20px;
+  margin-bottom: 15px;
+}
+
+/* Questão 5 */
+#menu { list-style-type: none; padding: 0; display: flex; }
+#menu li { margin-right: 15px; }
+
+/* Questão 6 */
+a { color: blue; text-decoration: none; }
+a:visited { color: purple; }
+a:hover { color: red; }
+
+/* Questão 7 */
+#tabela-dados { border-collapse: collapse; width: 100%; border: 1px solid #ccc; }
+#tabela-dados th { background-color: #f0f0f0; border: 1px solid #ccc; }
+#tabela-dados td { border: 1px solid #ccc; }
+#tabela-dados tr:nth-child(even) { background-color: #e0e0e0; }
+
+/* Questão 8 */
+#container-flex { display: flex; align-items: center; justify-content: space-between; }
+
+/* Questão 9 */
+@media (max-width: 600px) {
+  #container-flex { flex-direction: column; }
+}
+
+/* Questão 10 */
+.btn {
+  background-color: #333;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.btn:hover { background-color: #555; }

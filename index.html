@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Exercício CSS</title>
+    <style>
+        body { font-family: sans-serif; padding: 20px; background-color: #f9f9f9; }
+
+        /* Estilo dos Cards */
+        .card {
+            background-color: #e0e0e0;
+            border: 1px solid #b0b0b0;
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 20px;
+        }
+
+        /* Estilo da Tabela */
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; }
+        th { background-color: #7ba8cf; color: white; padding: 10px; border: 1px solid #999; }
+        td { background-color: #d1d8e8; padding: 10px; border: 1px solid #999; }
+
+        /* Layout dos itens verdes */
+        #container-flex { display: flex; gap: 10px; margin-bottom: 20px; }
+        .item-verde {
+            background-color: #9cd5a5;
+            padding: 20px;
+            text-align: center;
+            flex: 1;
+            border-radius: 5px;
+        }
+
+        /* Estilo do Botão */
+        .btn {
+            background-color: #007bff;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <h2>Card 1</h2>
+        <p>Este é um exemplo de card utilizando HTML e CSS.</p>
+    </div>
+
+    <div class="card">
+        <h2>Card 2</h2>
+        <p>Aqui temos outro card para mostrar como o CSS muda o visual.</p>
+    </div>
+
+    <table>
+        <tr><th>Nome</th><th>Curso</th><th>Idade</th></tr>
+        <tr><td>Maria</td><td>Sistemas de Informação</td><td>20</td></tr>
+        <tr><td>João</td><td>ADS</td><td>22</td></tr>
+        <tr><td>Ana</td><td>Ciência da Computação</td><td>21</td></tr>
+    </table>
+
+    <div id="container-flex">
+        <div class="item-verde">Item 1</div>
+        <div class="item-verde">Item 2</div>
+        <div class="item-verde">Item 3</div>
+    </div>
+
+    <button class="btn">Clique Aqui</button>
+
+</body>
+</html>
